@@ -13,7 +13,7 @@ export default function Page() {
       title="Waterfall Proposals"
       subtitle="Adventure Proposals"
       description="Surrounded by lush jungle and cascading water. The most magical, hidden-gem locations in Bali for an adventure proposal your partner will never see coming."
-      heroImage="https://images.unsplash.com/photo-1512757776214-26d36777b513?w=1920&q=80"
+      heroImage="/images/proposals/waterfall-bali.jpg"
       features={[
         { title: "Secret Locations", description: "We know waterfalls tourists don't. Secluded, stunning, and perfect for a private moment." },
         { title: "Jungle Styling", description: "Tropical flowers, natural greenery, and romantic touches that feel like they belong in paradise." },
