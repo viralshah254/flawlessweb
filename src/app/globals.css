@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal;
+  }
+
+  ::selection {
+    @apply bg-primary/30 text-charcoal;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-champagne;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/40 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/60;
+  }
+}
+
+@layer components {
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #C8956C 0%, #E8C4A0 40%, #D4AC89 60%, #C8956C 100%);
+  }
+
+  .section-padding {
+    @apply px-5 md:px-8 lg:px-16 xl:px-24;
+  }
+
+  .heading-xl {
+    @apply font-playfair text-4xl md:text-5xl lg:text-6xl xl:text-7xl leading-[1.1] tracking-tight;
+  }
+
+  .heading-lg {
+    @apply font-playfair text-3xl md:text-4xl lg:text-5xl leading-[1.15] tracking-tight;
+  }
+
+  .heading-md {
+    @apply font-playfair text-2xl md:text-3xl lg:text-4xl leading-[1.2];
+  }
+
+  .heading-sm {
+    @apply font-playfair text-xl md:text-2xl leading-[1.25];
+  }
+
+  .body-lg {
+    @apply text-base md:text-lg leading-relaxed;
+  }
+
+  .body-md {
+    @apply text-sm md:text-base leading-relaxed;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 bg-primary text-white font-medium rounded-full
+           transition-all duration-300 ease-out
+           hover:bg-primary-dark hover:shadow-lg hover:shadow-primary/25 hover:-translate-y-0.5
+           active:translate-y-0 active:shadow-md;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-primary text-primary font-medium rounded-full
+           transition-all duration-300 ease-out
+           hover:bg-primary hover:text-white hover:shadow-lg hover:shadow-primary/25 hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  .btn-white {
+    @apply inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-charcoal font-medium rounded-full
+           transition-all duration-300 ease-out
+           hover:bg-champagne hover:shadow-lg hover:-translate-y-0.5
+           active:translate-y-0;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 ease-out
+           hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10;
+  }
+
+  .image-reveal {
+    clip-path: inset(0 100% 0 0);
+    animation: image-reveal 1.2s ease-out forwards;
+  }
+
+  .line-ornament {
+    @apply relative;
+  }
+  .line-ornament::after {
+    content: "";
+    @apply block w-16 h-[2px] bg-primary mt-4 mx-auto;
+  }
+
+  .section-label {
+    @apply text-xs md:text-sm font-medium tracking-[0.2em] uppercase text-primary;
+  }
+
+  .overlay-dark {
+    @apply absolute inset-0 bg-gradient-to-b from-charcoal/60 via-charcoal/40 to-charcoal/70;
+  }
+
+  .overlay-gold {
+    @apply absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-primary/10;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+@keyframes image-reveal {
+  0% { clip-path: inset(0 100% 0 0); }
+  100% { clip-path: inset(0 0% 0 0); }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+.petal {
+  position: fixed;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0;
+  will-change: transform;
+}
+
+.hero-gradient-animated {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease-in-out infinite;
+}
