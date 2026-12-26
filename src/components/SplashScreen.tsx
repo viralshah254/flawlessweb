@@ -161,15 +161,15 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
 
   useEffect(() => {
     const timers = [
-      setTimeout(() => setPhase(1), 200),
-      setTimeout(() => setActiveWord(0), 600),
-      setTimeout(() => setActiveWord(1), 1400),
-      setTimeout(() => setActiveWord(2), 2200),
-      setTimeout(() => setActiveWord(3), 3000),
-      setTimeout(() => { setActiveWord(4); setBurstIntensity(1); }, 3800),
-      setTimeout(() => setPhase(2), 4600),
-      setTimeout(() => setPhase(3), 5200),
-      setTimeout(finish, 6000),
+      setTimeout(() => setPhase(1), 300),
+      setTimeout(() => setActiveWord(0), 1000),
+      setTimeout(() => setActiveWord(1), 2800),
+      setTimeout(() => setActiveWord(2), 4600),
+      setTimeout(() => setActiveWord(3), 6400),
+      setTimeout(() => { setActiveWord(4); setBurstIntensity(1); }, 8200),
+      setTimeout(() => setPhase(2), 9500),
+      setTimeout(() => setPhase(3), 10200),
+      setTimeout(finish, 11000),
     ];
     return () => timers.forEach(clearTimeout);
   }, [finish]);
@@ -298,10 +298,10 @@ export default function SplashScreen({ onComplete }: { onComplete: () => void })
                 {activeWord >= 0 && activeWord < journey.length && (
                   <motion.div
                     key={activeWord}
-                    initial={{ opacity: 0, scale: 0.6, y: 40, filter: "blur(12px)" }}
+                    initial={{ opacity: 0, scale: 0.7, y: 30, filter: "blur(10px)" }}
                     animate={{ opacity: 1, scale: 1, y: 0, filter: "blur(0px)" }}
-                    exit={{ opacity: 0, scale: 1.15, y: -30, filter: "blur(8px)" }}
-                    transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+                    exit={{ opacity: 0, scale: 1.1, y: -20, filter: "blur(6px)" }}
+                    transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
                     className="absolute text-center z-10"
                   >
                     <h1
