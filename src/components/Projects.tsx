@@ -11,7 +11,7 @@ const projects = [
     location: "Sanur Beach",
     type: "Beach",
     description: "A sunrise beach proposal with a floral arch facing the ocean, captured by our team at Sanur.",
-    image: "/images/proposals/site-beach.jpg",
+    image: "/images/proposals/beach-arch.jpg",
     month: "July 2026",
   },
   {
@@ -20,7 +20,7 @@ const projects = [
     location: "Batu Belig Beach",
     type: "Beach",
     description: "Golden hour on Batu Belig with MARRY ME marquee lights, red roses, candles, and the Indian Ocean as witness.",
-    image: "/images/proposals/site-hero.jpg",
+    image: "/images/proposals/beach-wide.jpg",
     month: "July 2026",
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     location: "Balangan Cliff",
     type: "Cliff",
     description: "Dramatic Balangan cliffs at sunset. We coordinated the entire setup while the couple enjoyed a spa day.",
-    image: "/images/proposals/gallery-02.jpg",
+    image: "/images/proposals/gallery-05.jpg",
     month: "May 2026",
   },
   {
@@ -46,8 +46,8 @@ const projects = [
     couple: "Baris & Partner",
     location: "Batu Belig Beach",
     type: "Beach",
-    description: "Rose petal pathways, photo memories lining the aisle, and candles lighting the way to the perfect moment.",
-    image: "/images/proposals/gallery-03.jpg",
+    description: "A pink heart-shaped floral arch on the beach with candles and rose petals — pure magic at golden hour.",
+    image: "/images/proposals/gallery-07.jpg",
     month: "July 2026",
   },
   {
@@ -55,8 +55,8 @@ const projects = [
     couple: "Thomas & Partner",
     location: "Batu Belig",
     type: "Beach",
-    description: "A grand MARRY ME display with heart-shaped rose petals, red roses, and marquee letters at sunset.",
-    image: "/images/proposals/gallery-04.jpg",
+    description: "A spectacular night proposal with fireworks, red rose heart arch, and candles under the stars.",
+    image: "/images/proposals/gallery-06.jpg",
     month: "July 2026",
   },
 ];

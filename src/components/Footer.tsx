@@ -19,8 +19,8 @@ const footerLinks = {
     { label: "Intimate Weddings", href: "/intimate-wedding-bali" },
   ],
   company: [
-    { label: "About Us", href: "/#about" },
-    { label: "Our Portfolio", href: "/#portfolio" },
+    { label: "About Us", href: "/about" },
+    { label: "Our Portfolio", href: "/portfolio" },
     { label: "Contact", href: "/contact" },
     { label: "Packages & Prices", href: "/packages" },
     { label: "FAQ", href: "/#faq" },
@@ -45,8 +45,8 @@ export default function Footer() {
                 src="/images/logo-hires.png"
                 alt="Flawless Proposal Bali"
                 width={120}
-                height={80}
-                className="brightness-0 invert opacity-70"
+                height={120}
+                className="opacity-80"
               />
             </Link>
             <p className="text-white/30 text-sm leading-relaxed mb-6">
