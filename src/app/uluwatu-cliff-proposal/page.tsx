@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Uluwatu Cliff Proposals in Bali",
+  title: "Uluwatu Cliff Proposals in Bali | Flawless Proposal Bali",
   description:
     "Explore cliffside proposals in Uluwatu. Compare private venue access, sunset timing, flower arrangements and discreet photography options.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/uluwatu-cliff-proposal" },
@@ -14,7 +14,7 @@ export default function Page() {
       title="Cliff Proposals in Uluwatu"
       subtitle="Proposal Packages"
       description="Dramatic ocean panoramas from Bali's most iconic clifftops. Private terraces, infinity views, and that unforgettable moment above the clouds with nothing but sky and sea."
-      gradient="from-slate-900 via-blue-900 to-indigo-900"
+      heroImage="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1920&q=80"
       features={[
         { title: "Private Cliff Venues", description: "Exclusive access to Bali's most stunning clifftop terraces — no crowds, no interruptions." },
         { title: "Infinity Ocean Views", description: "180-degree panoramas of the Indian Ocean, perfect for golden hour and that magical blue hour." },

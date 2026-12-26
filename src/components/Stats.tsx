@@ -1,56 +1,93 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
-import { useInView } from "framer-motion";
+import { motion, useInView, useScroll, useTransform } from "framer-motion";
 
-function Counter({ end, suffix = "", duration = 2000 }: { end: number; suffix?: string; duration?: number }) {
+function Counter({ end, suffix = "", decimals = 0, duration = 2000 }: { end: number; suffix?: string; decimals?: number; duration?: number }) {
   const [count, setCount] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
 
   useEffect(() => {
     if (!isInView) return;
-    let start = 0;
-    const step = end / (duration / 16);
+    const target = end;
+    const steps = duration / 16;
+    let current = 0;
+    let frame = 0;
     const timer = setInterval(() => {
-      start += step;
-      if (start >= end) {
-        setCount(end);
+      frame++;
+      const progress = Math.min(frame / steps, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      current = target * eased;
+      if (progress >= 1) {
+        setCount(target);
         clearInterval(timer);
       } else {
-        setCount(Math.floor(start));
+        setCount(decimals > 0 ? parseFloat(current.toFixed(decimals)) : Math.floor(current));
       }
     }, 16);
     return () => clearInterval(timer);
-  }, [isInView, end, duration]);
+  }, [isInView, end, decimals, duration]);
 
-  return <span ref={ref}>{count}{suffix}</span>;
+  return <span ref={ref}>{decimals > 0 ? count.toFixed(decimals) : count}{suffix}</span>;
 }
 
 const stats = [
-  { value: 120, suffix: "+", label: "Proposals Planned", icon: "💍" },
-  { value: 5, suffix: ".0", label: "Google Rating", icon: "⭐" },
-  { value: 100, suffix: "%", label: "Success Rate", icon: "✨" },
-  { value: 6, suffix: "+", label: "Years Experience", icon: "🌺" },
+  { value: 120, suffix: "+", label: "Proposals Planned", decimals: 0 },
+  { value: 5, suffix: "", label: "Google Rating", decimals: 1 },
+  { value: 100, suffix: "%", label: "Success Rate", decimals: 0 },
+  { value: 6, suffix: "+", label: "Years Experience", decimals: 0 },
 ];
 
 export default function Stats() {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 0.3 });
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "end start"],
+  });
+  const bgY = useTransform(scrollYProgress, [0, 1], ["0%", "20%"]);
+
   return (
-    <section className="relative -mt-1 py-16 md:py-20 bg-ivory">
-      <div className="max-w-6xl mx-auto section-padding">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
-          {stats.map((stat) => (
-            <div key={stat.label} className="text-center group">
-              <div className="text-3xl mb-3 group-hover:scale-110 transition-transform duration-300">
-                {stat.icon}
+    <section className="relative py-24 md:py-28 bg-navy-700 overflow-hidden" ref={ref}>
+      <motion.div
+        className="absolute inset-0 opacity-[0.03]"
+        style={{ y: bgY }}
+      >
+        <div
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(212,168,83,0.8) 1px, transparent 0)`,
+            backgroundSize: "32px 32px",
+          }}
+        />
+      </motion.div>
+
+      <div className="max-w-6xl mx-auto section-padding relative">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-16">
+          {stats.map((stat, i) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, y: 40, scale: 0.9 }}
+              animate={isInView ? { opacity: 1, y: 0, scale: 1 } : {}}
+              transition={{ duration: 0.7, delay: i * 0.12, ease: [0.25, 0.4, 0.25, 1] }}
+              className="text-center group"
+            >
+              <div className="relative inline-block">
+                <motion.div
+                  initial={{ scaleX: 0 }}
+                  animate={isInView ? { scaleX: 1 } : {}}
+                  transition={{ duration: 0.6, delay: 0.5 + i * 0.1 }}
+                  className="absolute -bottom-2 left-0 right-0 h-[1px] bg-primary/20 origin-left"
+                />
+                <div className="font-playfair text-5xl md:text-6xl lg:text-7xl font-bold text-primary mb-4">
+                  <Counter end={stat.value} suffix={stat.suffix} decimals={stat.decimals} />
+                </div>
               </div>
-              <div className="font-playfair text-3xl md:text-4xl lg:text-5xl font-bold text-charcoal mb-2">
-                <Counter end={stat.value} suffix={stat.suffix} />
-              </div>
-              <div className="text-sm md:text-base text-charcoal/60 font-medium tracking-wide">
+              <div className="text-[11px] text-white/35 font-medium tracking-[0.2em] uppercase">
                 {stat.label}
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

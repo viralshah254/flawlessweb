@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Private Villa Proposal in Bali",
+  title: "Private Villa Proposal in Bali | Flawless Proposal Bali",
   description: "Transform your Bali villa into a romantic paradise. We style your space with flowers, candles, and dinner while you're out exploring.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/villa-proposal-bali" },
 };
@@ -13,7 +13,7 @@ export default function Page() {
       title="Private Villa Proposals"
       subtitle="Proposal Packages"
       description="Return to your villa and find it transformed into a romantic paradise. We style your space with flowers, candles, and a private dinner setup while you're out exploring Bali."
-      gradient="from-emerald-900 via-teal-900 to-green-900"
+      heroImage="https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=1920&q=80"
       features={[
         { title: "Complete Privacy", description: "No venue fees, no strangers — just the two of you in your own villa surrounded by romance." },
         { title: "Surprise Setup", description: "We coordinate with your villa staff to transform the space while you're on a planned outing." },

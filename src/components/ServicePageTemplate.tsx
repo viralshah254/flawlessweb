@@ -1,17 +1,19 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import AnimatedSection from "@/components/AnimatedSection";
 import FAQ from "@/components/FAQ";
+import SmoothScroll from "@/components/SmoothScroll";
 
 interface ServicePageProps {
   title: string;
   subtitle: string;
   description: string;
-  gradient: string;
+  heroImage: string;
   features: { title: string; description: string }[];
   locations: string[];
   includes: string[];
@@ -19,38 +21,70 @@ interface ServicePageProps {
   priceNote: string;
 }
 
+function AnimatedSection({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
+  const ref = useRef(null);
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.7, delay, ease: [0.25, 0.4, 0.25, 1] }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
 export default function ServicePageTemplate({
   title,
   subtitle,
   description,
-  gradient,
+  heroImage,
   features,
   locations,
   includes,
   price,
   priceNote,
 }: ServicePageProps) {
+  const heroRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"],
+  });
+  const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "25%"]);
+  const imageScale = useTransform(scrollYProgress, [0, 1], [1.1, 1.25]);
+
   return (
-    <>
+    <SmoothScroll>
       <Header />
       <main>
-        {/* Hero */}
-        <section className={`pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden`}>
-          <div className={`absolute inset-0 bg-gradient-to-br ${gradient}`} />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/20" />
-          <div className="max-w-4xl mx-auto section-padding text-center relative z-10">
+        <section ref={heroRef} className="relative h-[70vh] min-h-[500px] flex items-end overflow-hidden">
+          <motion.div className="absolute inset-0 -inset-y-10" style={{ y: imageY, scale: imageScale }}>
+            <Image
+              src={heroImage}
+              alt={title}
+              fill
+              className="object-cover"
+              priority
+              sizes="100vw"
+            />
+          </motion.div>
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-700 via-navy-700/40 to-navy-700/20" />
+          <div className="relative z-10 max-w-4xl mx-auto section-padding pb-16 md:pb-20 w-full">
             <motion.span
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              className="section-label text-white/70"
+              className="text-primary text-xs tracking-[0.3em] uppercase font-semibold"
             >
               {subtitle}
             </motion.span>
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="heading-xl text-white mt-4 mb-6"
+              transition={{ delay: 0.1, duration: 0.8 }}
+              className="font-playfair text-4xl md:text-6xl text-white mt-3 mb-5 leading-tight"
             >
               {title}
             </motion.h1>
@@ -58,7 +92,7 @@ export default function ServicePageTemplate({
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="font-cormorant text-xl text-white/70 max-w-2xl mx-auto mb-8"
+              className="font-cormorant text-lg md:text-xl text-white/70 max-w-2xl mb-8 italic"
             >
               {description}
             </motion.p>
@@ -66,35 +100,41 @@ export default function ServicePageTemplate({
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="flex flex-col sm:flex-row gap-4 justify-center"
+              className="flex flex-col sm:flex-row gap-4"
             >
               <a
                 href="https://wa.me/message/FEWKZ5ZBGMRCP1"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary"
+                className="bg-primary text-navy-700 px-8 py-4 text-sm uppercase tracking-[0.15em] font-semibold text-center hover:bg-primary-light transition-colors"
               >
                 Get a Quote
               </a>
-              <a href="/packages" className="btn-outline border-white/30 text-white hover:bg-white hover:text-charcoal">
+              <a
+                href="/packages"
+                className="border border-white/30 text-white px-8 py-4 text-sm uppercase tracking-[0.15em] font-semibold text-center hover:border-primary hover:text-primary transition-colors"
+              >
                 Compare All Packages
               </a>
             </motion.div>
           </div>
         </section>
 
-        {/* Features */}
-        <section className="py-16 md:py-24 bg-ivory">
+        <section className="py-20 md:py-28 bg-ivory">
           <div className="max-w-6xl mx-auto section-padding">
             <AnimatedSection className="text-center mb-14">
-              <h2 className="heading-md mb-4">What Makes This Special</h2>
+              <span className="text-primary text-xs tracking-[0.3em] uppercase font-semibold">Details</span>
+              <h2 className="font-playfair text-3xl md:text-4xl text-navy-700 mt-3">
+                What Makes This <span className="text-gradient-gold italic">Special</span>
+              </h2>
             </AnimatedSection>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {features.map((feature, i) => (
-                <AnimatedSection key={feature.title} delay={i * 0.1}>
-                  <div className="bg-white rounded-xl p-6 card-hover border border-champagne">
-                    <h3 className="font-playfair text-lg mb-2">{feature.title}</h3>
-                    <p className="text-charcoal/60 text-sm leading-relaxed">{feature.description}</p>
+                <AnimatedSection key={feature.title} delay={i * 0.08}>
+                  <div className="bg-white p-7 border border-navy-700/5 hover:border-primary/20 transition-colors group">
+                    <div className="w-8 h-[2px] bg-primary mb-5 group-hover:w-12 transition-all" />
+                    <h3 className="font-playfair text-lg text-navy-700 mb-2">{feature.title}</h3>
+                    <p className="text-navy-300 text-sm leading-relaxed">{feature.description}</p>
                   </div>
                 </AnimatedSection>
               ))}
@@ -102,36 +142,36 @@ export default function ServicePageTemplate({
           </div>
         </section>
 
-        {/* What's included + pricing */}
-        <section className="py-16 md:py-24 bg-champagne/30">
+        <section className="py-20 md:py-28 bg-stone/30">
           <div className="max-w-4xl mx-auto section-padding">
             <div className="grid md:grid-cols-2 gap-12">
               <AnimatedSection>
-                <h2 className="heading-md mb-6">What&apos;s Included</h2>
-                <ul className="space-y-3">
+                <span className="text-primary text-xs tracking-[0.3em] uppercase font-semibold">Package</span>
+                <h2 className="font-playfair text-3xl text-navy-700 mt-3 mb-8">What&apos;s Included</h2>
+                <ul className="space-y-4">
                   {includes.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-charcoal/70">
+                    <li key={item} className="flex items-start gap-3 text-navy-300">
                       <svg className="w-5 h-5 text-primary shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                       </svg>
-                      {item}
+                      <span className="text-sm">{item}</span>
                     </li>
                   ))}
                 </ul>
               </AnimatedSection>
 
-              <AnimatedSection delay={0.2}>
-                <div className="bg-white rounded-2xl p-8 card-hover border border-champagne">
-                  <h3 className="font-playfair text-lg mb-1">Starting From</h3>
-                  <p className="font-playfair text-3xl text-primary mb-2">{price}</p>
-                  <p className="text-charcoal/50 text-sm mb-6">{priceNote}</p>
+              <AnimatedSection delay={0.15}>
+                <div className="bg-white p-8 border border-navy-700/5">
+                  <h3 className="text-primary text-xs tracking-[0.3em] uppercase font-semibold mb-1">Starting From</h3>
+                  <p className="font-playfair text-4xl text-navy-700 mb-2">{price}</p>
+                  <p className="text-navy-200 text-sm mb-8">{priceNote}</p>
 
-                  <h4 className="text-sm font-medium text-charcoal/40 uppercase tracking-wider mb-3">
+                  <h4 className="text-xs font-semibold text-navy-200 uppercase tracking-[0.2em] mb-3">
                     Available Locations
                   </h4>
-                  <div className="flex flex-wrap gap-2 mb-6">
+                  <div className="flex flex-wrap gap-2 mb-8">
                     {locations.map((loc) => (
-                      <span key={loc} className="text-xs px-3 py-1.5 rounded-full bg-champagne text-charcoal/70">
+                      <span key={loc} className="text-xs px-3 py-1.5 bg-navy-700/5 text-navy-300">
                         {loc}
                       </span>
                     ))}
@@ -141,7 +181,7 @@ export default function ServicePageTemplate({
                     href="https://wa.me/message/FEWKZ5ZBGMRCP1"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-full text-center"
+                    className="block bg-primary text-navy-700 px-8 py-4 text-sm uppercase tracking-[0.15em] font-semibold text-center hover:bg-primary-light transition-colors w-full"
                   >
                     Book Free Consultation
                   </a>
@@ -155,6 +195,6 @@ export default function ServicePageTemplate({
       </main>
       <Footer />
       <WhatsAppButton />
-    </>
+    </SmoothScroll>
   );
 }

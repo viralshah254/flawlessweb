@@ -2,10 +2,11 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
+import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import AnimatedSection from "@/components/AnimatedSection";
+import SmoothScroll from "@/components/SmoothScroll";
 
 const packages = [
   {
@@ -14,6 +15,7 @@ const packages = [
     price: "From IDR 5,000,000",
     priceUSD: "~USD $315",
     location: "Seminyak, Sanur, Melasti",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
     includes: [
       "Beach location scouting & setup",
       "Floral styling (roses & tropical flowers)",
@@ -24,8 +26,8 @@ const packages = [
       "Setup & cleanup",
     ],
     addOns: ["Videographer", "Drone footage", "Musician"],
-    gradient: "from-amber-600 to-orange-500",
     popular: false,
+    href: "/beach-proposal-bali",
   },
   {
     name: "Clifftop Sunset",
@@ -33,6 +35,7 @@ const packages = [
     price: "From IDR 8,500,000",
     priceUSD: "~USD $535",
     location: "Uluwatu, Balangan, Gunung Payung",
+    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
     includes: [
       "Private clifftop venue booking",
       "Premium floral arch & styling",
@@ -44,8 +47,8 @@ const packages = [
       "Sunset timing coordination",
     ],
     addOns: ["Videographer + drone", "Private dinner after", "Fireworks"],
-    gradient: "from-blue-600 to-indigo-500",
     popular: true,
+    href: "/uluwatu-cliff-proposal",
   },
   {
     name: "Private Villa",
@@ -53,6 +56,7 @@ const packages = [
     price: "From IDR 7,000,000",
     priceUSD: "~USD $440",
     location: "Your Bali villa",
+    image: "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800&q=80",
     includes: [
       "Villa decoration design & setup",
       "Full floral styling (bedroom & living area)",
@@ -64,8 +68,8 @@ const packages = [
       "Complete cleanup",
     ],
     addOns: ["In-villa spa treatment", "Musician", "Custom neon sign"],
-    gradient: "from-emerald-600 to-teal-500",
     popular: false,
+    href: "/villa-proposal-bali",
   },
   {
     name: "Waterfall Adventure",
@@ -73,6 +77,7 @@ const packages = [
     price: "From IDR 9,000,000",
     priceUSD: "~USD $565",
     location: "Ubud, Munduk, Sekumpul",
+    image: "https://images.unsplash.com/photo-1512757776214-26d36777b513?w=800&q=80",
     includes: [
       "Secret waterfall location access",
       "Tropical floral arrangement",
@@ -84,8 +89,8 @@ const packages = [
       "Rain contingency plan",
     ],
     addOns: ["Videographer", "Private lunch in Ubud", "Balinese ceremony blessing"],
-    gradient: "from-cyan-600 to-teal-500",
     popular: false,
+    href: "/waterfall-proposal-bali",
   },
   {
     name: "Romantic Dinner",
@@ -93,6 +98,7 @@ const packages = [
     price: "From IDR 6,500,000",
     priceUSD: "~USD $410",
     location: "Jimbaran, Seminyak, Ubud",
+    image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
     includes: [
       "Private dining venue booking",
       "Table decoration & floral centrepiece",
@@ -104,8 +110,8 @@ const packages = [
       "Champagne toast",
     ],
     addOns: ["Live musician", "Custom cake", "Fireworks"],
-    gradient: "from-rose-600 to-pink-500",
     popular: false,
+    href: "/dinner-proposal-bali",
   },
   {
     name: "Bespoke Experience",
@@ -113,6 +119,7 @@ const packages = [
     price: "Custom Quote",
     priceUSD: "Tell us your vision",
     location: "Anywhere in Bali",
+    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
     includes: [
       "Unlimited creative consultation",
       "Custom location sourcing",
@@ -124,8 +131,8 @@ const packages = [
       "Full setup & cleanup",
     ],
     addOns: ["Multiple locations", "Pre-proposal activities", "Post-proposal celebration"],
-    gradient: "from-violet-600 to-purple-500",
     popular: false,
+    href: "/custom-proposal-bali",
   },
 ];
 
@@ -135,17 +142,23 @@ export default function PackagesPage() {
   const [expanded, setExpanded] = useState<number | null>(null);
 
   return (
-    <>
+    <SmoothScroll>
       <Header />
       <main>
-        {/* Hero */}
-        <section className="pt-32 pb-16 md:pt-40 md:pb-20 bg-gradient-to-b from-charcoal via-[#2d1f1a] to-ivory relative">
+        <section className="pt-32 pb-16 md:pt-40 md:pb-20 bg-navy-700 relative overflow-hidden">
+          <div
+            className="absolute inset-0 opacity-[0.03]"
+            style={{
+              backgroundImage: `radial-gradient(circle at 1px 1px, rgba(212,168,83,0.8) 1px, transparent 0)`,
+              backgroundSize: "32px 32px",
+            }}
+          />
           <div className="max-w-4xl mx-auto section-padding text-center relative z-10">
             <motion.span
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="section-label text-primary-light"
+              className="text-primary text-xs tracking-[0.3em] uppercase font-semibold"
             >
               Packages & Prices
             </motion.span>
@@ -153,7 +166,7 @@ export default function PackagesPage() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="heading-xl text-white mt-4 mb-6"
+              className="font-playfair text-4xl md:text-6xl text-white mt-4 mb-6"
             >
               Explore Our Bali{" "}
               <span className="text-gradient-gold italic">Proposal</span> Packages
@@ -162,7 +175,7 @@ export default function PackagesPage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="font-cormorant text-xl text-white/60 max-w-2xl mx-auto"
+              className="font-cormorant text-xl text-white/50 max-w-2xl mx-auto italic"
             >
               Every package is a starting point. We personalise every detail
               to match your story, your partner, and your budget.
@@ -170,49 +183,55 @@ export default function PackagesPage() {
           </div>
         </section>
 
-        {/* Packages Grid */}
-        <section className="py-16 md:py-24 bg-ivory" ref={ref}>
+        <section className="py-20 md:py-28 bg-ivory" ref={ref}>
           <div className="max-w-7xl mx-auto section-padding">
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {packages.map((pkg, i) => (
                 <motion.div
                   key={pkg.name}
                   initial={{ opacity: 0, y: 40 }}
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
-                  transition={{ duration: 0.6, delay: i * 0.1 }}
+                  transition={{ duration: 0.6, delay: i * 0.08 }}
                   className="relative group"
                 >
                   {pkg.popular && (
                     <div className="absolute -top-3 left-1/2 -translate-x-1/2 z-10">
-                      <span className="bg-primary text-white text-xs font-bold px-4 py-1.5 rounded-full shadow-lg">
+                      <span className="bg-primary text-navy-700 text-[10px] font-bold px-4 py-1.5 uppercase tracking-[0.15em]">
                         Most Popular
                       </span>
                     </div>
                   )}
-                  <div className={`bg-white rounded-2xl overflow-hidden card-hover border ${
-                    pkg.popular ? "border-primary/30 shadow-lg shadow-primary/10" : "border-champagne"
+                  <div className={`bg-white overflow-hidden border transition-colors ${
+                    pkg.popular ? "border-primary/30 shadow-lg shadow-primary/10" : "border-navy-700/5 hover:border-primary/20"
                   }`}>
-                    {/* Header */}
-                    <div className={`bg-gradient-to-r ${pkg.gradient} p-6 text-white`}>
-                      <h3 className="font-playfair text-2xl mb-1">{pkg.name}</h3>
-                      <p className="text-white/70 text-sm">{pkg.tagline}</p>
+                    <div className="relative h-44 overflow-hidden">
+                      <Image
+                        src={pkg.image}
+                        alt={pkg.name}
+                        fill
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-navy-700/60 to-transparent" />
+                      <div className="absolute bottom-4 left-5">
+                        <h3 className="font-playfair text-xl text-white">{pkg.name}</h3>
+                        <p className="text-white/60 text-xs">{pkg.tagline}</p>
+                      </div>
                     </div>
 
-                    {/* Price */}
-                    <div className="p-6 border-b border-champagne">
-                      <p className="font-playfair text-2xl text-charcoal">{pkg.price}</p>
-                      <p className="text-charcoal/40 text-sm">{pkg.priceUSD}</p>
+                    <div className="p-5 border-b border-navy-700/5">
+                      <p className="font-playfair text-2xl text-navy-700">{pkg.price}</p>
+                      <p className="text-navy-200 text-sm">{pkg.priceUSD}</p>
                       <p className="text-primary text-xs mt-2 font-medium">{pkg.location}</p>
                     </div>
 
-                    {/* Includes */}
-                    <div className="p-6">
-                      <p className="text-xs font-medium text-charcoal/40 uppercase tracking-wider mb-4">
+                    <div className="p-5">
+                      <p className="text-[10px] font-semibold text-navy-200 uppercase tracking-[0.2em] mb-4">
                         What&apos;s included
                       </p>
-                      <ul className="space-y-2.5">
+                      <ul className="space-y-2">
                         {pkg.includes.map((item) => (
-                          <li key={item} className="flex items-start gap-2 text-sm text-charcoal/70">
+                          <li key={item} className="flex items-start gap-2 text-sm text-navy-300">
                             <svg className="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                               <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
                             </svg>
@@ -221,7 +240,6 @@ export default function PackagesPage() {
                         ))}
                       </ul>
 
-                      {/* Add-ons */}
                       <button
                         onClick={() => setExpanded(expanded === i ? null : i)}
                         className="mt-4 text-xs text-primary hover:text-primary-dark transition-colors font-medium"
@@ -235,8 +253,8 @@ export default function PackagesPage() {
                           className="mt-3 space-y-1.5"
                         >
                           {pkg.addOns.map((addon) => (
-                            <p key={addon} className="text-xs text-charcoal/50 flex items-center gap-2">
-                              <span className="w-1 h-1 rounded-full bg-primary/40" />
+                            <p key={addon} className="text-xs text-navy-200 flex items-center gap-2">
+                              <span className="w-1 h-1 bg-primary/40" />
                               {addon}
                             </p>
                           ))}
@@ -244,15 +262,24 @@ export default function PackagesPage() {
                       )}
                     </div>
 
-                    {/* CTA */}
-                    <div className="p-6 pt-0">
+                    <div className="p-5 pt-0 flex gap-3">
                       <a
                         href="https://wa.me/message/FEWKZ5ZBGMRCP1"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`w-full text-center ${pkg.popular ? "btn-primary" : "btn-outline"} text-sm py-3`}
+                        className={`flex-1 text-center text-sm py-3 uppercase tracking-[0.1em] font-semibold transition-colors ${
+                          pkg.popular
+                            ? "bg-primary text-navy-700 hover:bg-primary-light"
+                            : "border border-navy-700/10 text-navy-700 hover:border-primary hover:text-primary"
+                        }`}
                       >
                         Get a Quote
+                      </a>
+                      <a
+                        href={pkg.href}
+                        className="text-sm py-3 px-4 text-primary hover:text-primary-dark transition-colors font-medium"
+                      >
+                        Details
                       </a>
                     </div>
                   </div>
@@ -260,33 +287,38 @@ export default function PackagesPage() {
               ))}
             </div>
 
-            {/* Note */}
-            <AnimatedSection className="mt-16 max-w-3xl mx-auto text-center">
-              <div className="bg-champagne/50 rounded-2xl p-8">
-                <h3 className="font-playfair text-xl mb-3 text-charcoal">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+              className="mt-20 max-w-3xl mx-auto text-center"
+            >
+              <div className="bg-navy-700 p-10 md:p-14">
+                <span className="text-primary text-xs tracking-[0.3em] uppercase font-semibold">Custom</span>
+                <h3 className="font-playfair text-2xl md:text-3xl text-white mt-3 mb-4">
                   Every Proposal is Custom
                 </h3>
-                <p className="text-charcoal/60 text-sm leading-relaxed">
+                <p className="text-white/40 text-sm leading-relaxed max-w-lg mx-auto">
                   These packages are starting points. After our free consultation,
                   we&apos;ll design a personalised proposal that matches your vision,
-                  your partner&apos;s personality, and your budget. No hidden fees —
-                  you&apos;ll always know the full cost before committing.
+                  your partner&apos;s personality, and your budget. No hidden fees.
                 </p>
                 <a
                   href="https://wa.me/message/FEWKZ5ZBGMRCP1"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-primary text-sm mt-6"
+                  className="inline-block bg-primary text-navy-700 px-8 py-4 text-sm uppercase tracking-[0.15em] font-semibold mt-8 hover:bg-primary-light transition-colors"
                 >
                   Book Free Consultation
                 </a>
               </div>
-            </AnimatedSection>
+            </motion.div>
           </div>
         </section>
       </main>
       <Footer />
       <WhatsAppButton />
-    </>
+    </SmoothScroll>
   );
 }

@@ -36,10 +36,9 @@ const footerLinks = {
 
 export default function Footer() {
   return (
-    <footer className="bg-charcoal pt-16 pb-8">
+    <footer className="bg-midnight pt-16 pb-8">
       <div className="max-w-7xl mx-auto section-padding">
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-10 mb-16">
-          {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="inline-block mb-4">
               <Image
@@ -47,10 +46,10 @@ export default function Footer() {
                 alt="Flawless Proposal Bali"
                 width={120}
                 height={80}
-                className="brightness-0 invert opacity-80"
+                className="brightness-0 invert opacity-70"
               />
             </Link>
-            <p className="text-white/40 text-sm leading-relaxed mb-6">
+            <p className="text-white/30 text-sm leading-relaxed mb-6">
               Bali&apos;s premier proposal and wedding planning team. Creating
               unforgettable moments since 2019.
             </p>
@@ -59,7 +58,7 @@ export default function Footer() {
                 href="https://www.instagram.com/flawlessproposalbali"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                className="w-9 h-9 bg-white/5 flex items-center justify-center hover:bg-primary hover:text-navy-700 transition-colors"
                 aria-label="Instagram"
               >
                 <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -70,7 +69,7 @@ export default function Footer() {
                 href="https://www.tiktok.com/@flawlessproposalbali"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                className="w-9 h-9 bg-white/5 flex items-center justify-center hover:bg-primary hover:text-navy-700 transition-colors"
                 aria-label="TikTok"
               >
                 <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -81,7 +80,7 @@ export default function Footer() {
                 href="https://wa.me/message/FEWKZ5ZBGMRCP1"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                className="w-9 h-9 bg-white/5 flex items-center justify-center hover:bg-primary hover:text-navy-700 transition-colors"
                 aria-label="WhatsApp"
               >
                 <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -91,15 +90,14 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Proposals */}
           <div>
-            <h4 className="text-white font-medium text-sm uppercase tracking-wider mb-4">
+            <h4 className="text-primary text-xs font-semibold uppercase tracking-[0.2em] mb-4">
               Proposals
             </h4>
             <ul className="space-y-2.5">
               {footerLinks.proposals.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-white/40 text-sm hover:text-primary transition-colors">
+                  <Link href={link.href} className="text-white/30 text-sm hover:text-primary transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -107,15 +105,14 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Weddings */}
           <div>
-            <h4 className="text-white font-medium text-sm uppercase tracking-wider mb-4">
+            <h4 className="text-primary text-xs font-semibold uppercase tracking-[0.2em] mb-4">
               Weddings
             </h4>
             <ul className="space-y-2.5">
               {footerLinks.weddings.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-white/40 text-sm hover:text-primary transition-colors">
+                  <Link href={link.href} className="text-white/30 text-sm hover:text-primary transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -123,15 +120,14 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Company */}
           <div>
-            <h4 className="text-white font-medium text-sm uppercase tracking-wider mb-4">
+            <h4 className="text-primary text-xs font-semibold uppercase tracking-[0.2em] mb-4">
               Company
             </h4>
             <ul className="space-y-2.5">
               {footerLinks.company.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-white/40 text-sm hover:text-primary transition-colors">
+                  <Link href={link.href} className="text-white/30 text-sm hover:text-primary transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -139,15 +135,14 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Locations */}
           <div>
-            <h4 className="text-white font-medium text-sm uppercase tracking-wider mb-4">
+            <h4 className="text-primary text-xs font-semibold uppercase tracking-[0.2em] mb-4">
               Locations
             </h4>
             <ul className="space-y-2.5">
               {footerLinks.locations.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-white/40 text-sm hover:text-primary transition-colors">
+                  <Link href={link.href} className="text-white/30 text-sm hover:text-primary transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -156,12 +151,11 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-white/30 text-xs">
+        <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-white/20 text-xs tracking-wider">
             &copy; {new Date().getFullYear()} Flawless Proposal Bali. All rights reserved.
           </p>
-          <p className="text-white/30 text-xs">
+          <p className="text-white/20 text-xs tracking-wider">
             Based in Bali, Indonesia · Serving couples worldwide
           </p>
         </div>

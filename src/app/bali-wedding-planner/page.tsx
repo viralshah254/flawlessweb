@@ -14,7 +14,7 @@ export default function Page() {
       title="Destination Weddings in Bali"
       subtitle="Wedding Planning"
       description="From elopements for two to celebrations for eighty guests, we coordinate every detail of your Bali wedding. Meet the local team who makes it happen."
-      gradient="from-primary-dark via-primary to-primary-dark"
+      heroImage="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
       features={[
         { title: "Full Wedding Coordination", description: "Venue, catering, decor, entertainment, accommodation, transport — we handle every element." },
         { title: "Venue Partnerships", description: "Exclusive access and preferred rates at Bali's most beautiful wedding venues." },

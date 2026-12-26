@@ -46,19 +46,19 @@ function FAQItem({ faq, index }: { faq: typeof faqs[0]; index: number }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.4, delay: index * 0.05 }}
-      className="border-b border-charcoal/10 last:border-0"
+      className="border-b border-navy-700/10 last:border-0"
     >
       <button
         onClick={() => setOpen(!open)}
         className="w-full py-6 flex items-start justify-between gap-4 text-left group"
       >
-        <span className="font-playfair text-lg md:text-xl text-charcoal group-hover:text-primary transition-colors">
+        <span className="font-playfair text-lg md:text-xl text-navy-700 group-hover:text-primary transition-colors">
           {faq.q}
         </span>
         <motion.span
           animate={{ rotate: open ? 45 : 0 }}
           transition={{ duration: 0.3 }}
-          className="shrink-0 w-8 h-8 rounded-full bg-champagne flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+          className="shrink-0 w-8 h-8 bg-navy-700/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-navy-700 transition-colors"
         >
           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
@@ -74,7 +74,7 @@ function FAQItem({ faq, index }: { faq: typeof faqs[0]; index: number }) {
             transition={{ duration: 0.3 }}
             className="overflow-hidden"
           >
-            <p className="pb-6 text-charcoal/60 leading-relaxed max-w-3xl">
+            <p className="pb-6 text-navy-300 leading-relaxed max-w-3xl">
               {faq.a}
             </p>
           </motion.div>
@@ -99,7 +99,7 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="py-20 md:py-32 bg-ivory" ref={ref}>
+    <section id="faq" className="py-24 md:py-36 bg-ivory" ref={ref}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -112,7 +112,7 @@ export default function FAQ() {
           className="text-center mb-14"
         >
           <span className="section-label">Questions</span>
-          <h2 className="heading-lg mt-4 mb-6">
+          <h2 className="heading-lg mt-4 mb-6 text-navy-700">
             Frequently Asked{" "}
             <span className="text-gradient-gold italic">Questions</span>
           </h2>
@@ -132,7 +132,7 @@ export default function FAQ() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-12"
         >
-          <p className="text-charcoal/50 mb-4 font-cormorant text-lg italic">
+          <p className="text-navy-200 mb-4 font-cormorant text-lg italic">
             Still have questions? We love to chat.
           </p>
           <a

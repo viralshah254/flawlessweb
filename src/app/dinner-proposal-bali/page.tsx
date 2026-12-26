@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Romantic Dinner Proposal in Bali",
+  title: "Romantic Dinner Proposal in Bali | Flawless Proposal Bali",
   description: "An intimate candlelit dinner under the stars. We coordinate the table, chef, and hidden photographer for the perfect moment.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/dinner-proposal-bali" },
 };
@@ -13,7 +13,7 @@ export default function Page() {
       title="Romantic Dinner Proposals"
       subtitle="Dining Experiences"
       description="An intimate candlelit dinner under the Bali stars. Our team decorates the table, coordinates with the chef, and signals your photographer at the perfect moment."
-      gradient="from-rose-900 via-pink-900 to-purple-900"
+      heroImage="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80"
       features={[
         { title: "Private Dining Venues", description: "Handpicked restaurants with private tables overlooking the ocean, rice fields, or jungle." },
         { title: "Chef Coordination", description: "We brief the chef so the proposal moment happens between courses, not during the main." },

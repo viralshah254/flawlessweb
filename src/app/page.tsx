@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useCallback } from "react";
 import dynamic from "next/dynamic";
+import SmoothScroll from "@/components/SmoothScroll";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
@@ -18,30 +18,12 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 const SplashScreen = dynamic(() => import("@/components/SplashScreen"), { ssr: false });
-const Confetti = dynamic(() => import("@/components/Confetti"), { ssr: false });
-const FloatingElements = dynamic(() => import("@/components/FloatingElements"), { ssr: false });
 
 export default function Home() {
-  const [splashDone, setSplashDone] = useState(false);
-  const [showConfetti, setShowConfetti] = useState(false);
-
-  const handleSplashComplete = useCallback(() => {
-    setSplashDone(true);
-    setShowConfetti(true);
-    setTimeout(() => setShowConfetti(false), 4000);
-  }, []);
-
   return (
     <>
-      <SplashScreen onComplete={handleSplashComplete} />
-      <Confetti active={showConfetti} />
-
-      <div
-        className={`transition-opacity duration-700 ${
-          splashDone ? "opacity-100" : "opacity-0"
-        }`}
-      >
-        <FloatingElements />
+      <SplashScreen onComplete={() => {}} />
+      <SmoothScroll>
         <Header />
         <main>
           <Hero />
@@ -58,7 +40,7 @@ export default function Home() {
         </main>
         <Footer />
         <WhatsAppButton />
-      </div>
+      </SmoothScroll>
     </>
   );
 }

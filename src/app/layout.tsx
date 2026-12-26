@@ -116,7 +116,7 @@ function OrganizationSchema() {
     priceRange: "$$",
     image: "https://www.flawlessbaliproposal.com/images/og-image.jpg",
     sameAs: [
-      "https://www.instagram.com/flawlessproposalbali",
+      "https://www.instagram.com/flawless_proposalbali",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",

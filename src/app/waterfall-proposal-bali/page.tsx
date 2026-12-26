@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Bali Waterfall Marriage Proposal",
+  title: "Bali Waterfall Marriage Proposal | Flawless Proposal Bali",
   description: "Propose surrounded by lush jungle and cascading water. The most magical, hidden-gem waterfall locations in Bali.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/waterfall-proposal-bali" },
 };
@@ -13,7 +13,7 @@ export default function Page() {
       title="Waterfall Proposals"
       subtitle="Adventure Proposals"
       description="Surrounded by lush jungle and cascading water. The most magical, hidden-gem locations in Bali for an adventure proposal your partner will never see coming."
-      gradient="from-cyan-900 via-teal-800 to-emerald-900"
+      heroImage="https://images.unsplash.com/photo-1512757776214-26d36777b513?w=1920&q=80"
       features={[
         { title: "Secret Locations", description: "We know waterfalls tourists don't. Secluded, stunning, and perfect for a private moment." },
         { title: "Jungle Styling", description: "Tropical flowers, natural greenery, and romantic touches that feel like they belong in paradise." },

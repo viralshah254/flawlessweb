@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Custom Luxury Proposal in Bali",
+  title: "Custom Luxury Proposal in Bali | Flawless Proposal Bali",
   description: "Fireworks, helicopters, traditional ceremonies — if you can dream it, we build it. Bespoke proposal planning for extraordinary moments.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/custom-proposal-bali" },
 };
@@ -13,7 +13,7 @@ export default function Page() {
       title="Bespoke Proposals"
       subtitle="Luxury Experiences"
       description="Fireworks over the ocean? A helicopter surprise? A proposal during a traditional Balinese ceremony? If you can dream it, we can make it happen."
-      gradient="from-violet-900 via-purple-900 to-fuchsia-900"
+      heroImage="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
       features={[
         { title: "Unlimited Creativity", description: "No package constraints. We design a one-of-a-kind experience from scratch, tailored to your story." },
         { title: "Any Location in Bali", description: "Mountain tops, private islands, temples at dawn — we have access to places most planners don't." },
