@@ -11,7 +11,7 @@ const projects = [
     location: "Sanur Beach",
     type: "Beach",
     description: "A sunrise beach proposal with a floral arch facing the ocean, captured by our team at Sanur.",
-    image: "/images/proposals/beach-wide.jpg",
+    image: "/images/proposals/site-beach.jpg",
     month: "July 2026",
   },
   {
@@ -20,7 +20,7 @@ const projects = [
     location: "Batu Belig Beach",
     type: "Beach",
     description: "Golden hour on Batu Belig with MARRY ME marquee lights, red roses, candles, and the Indian Ocean as witness.",
-    image: "/images/proposals/beach-hero.jpg",
+    image: "/images/proposals/site-hero.jpg",
     month: "July 2026",
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     location: "Gunung Payung",
     type: "Cliff",
     description: "A secluded clifftop above one of Bali's hidden beaches. Pampas grass, tropical flowers, and a secret photographer.",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+    image: "/images/proposals/site-cliff.jpg",
     month: "June 2026",
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     location: "Balangan Cliff",
     type: "Cliff",
     description: "Dramatic Balangan cliffs at sunset. We coordinated the entire setup while the couple enjoyed a spa day.",
-    image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80",
+    image: "/images/proposals/gallery-02.jpg",
     month: "May 2026",
   },
   {
@@ -47,7 +47,7 @@ const projects = [
     location: "Batu Belig Beach",
     type: "Beach",
     description: "Rose petal pathways, photo memories lining the aisle, and candles lighting the way to the perfect moment.",
-    image: "/images/proposals/beach-detail.jpg",
+    image: "/images/proposals/gallery-03.jpg",
     month: "July 2026",
   },
   {
@@ -56,7 +56,7 @@ const projects = [
     location: "Batu Belig",
     type: "Beach",
     description: "A grand MARRY ME display with heart-shaped rose petals, red roses, and marquee letters at sunset.",
-    image: "/images/proposals/beach-sunset.jpg",
+    image: "/images/proposals/gallery-04.jpg",
     month: "July 2026",
   },
 ];

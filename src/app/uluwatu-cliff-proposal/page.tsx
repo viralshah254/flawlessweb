@@ -14,7 +14,7 @@ export default function Page() {
       title="Cliff Proposals in Uluwatu"
       subtitle="Proposal Packages"
       description="Dramatic ocean panoramas from Bali's most iconic clifftops. Private terraces, infinity views, and that unforgettable moment above the clouds with nothing but sky and sea."
-      heroImage="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1920&q=80"
+      heroImage="/images/proposals/site-cliff.jpg"
       features={[
         { title: "Private Cliff Venues", description: "Exclusive access to Bali's most stunning clifftop terraces — no crowds, no interruptions." },
         { title: "Infinity Ocean Views", description: "180-degree panoramas of the Indian Ocean, perfect for golden hour and that magical blue hour." },

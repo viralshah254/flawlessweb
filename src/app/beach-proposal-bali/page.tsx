@@ -14,7 +14,7 @@ export default function Page() {
       title="Beach Proposals in Bali"
       subtitle="Proposal Packages"
       description="Golden sand beneath your feet, the Indian Ocean as your backdrop. Our beach proposal setups are designed for the magic of sunrise or sunset — the moment when Bali's coastline turns to gold."
-      heroImage="/images/proposals/beach-hero.jpg"
+      heroImage="/images/proposals/site-beach.jpg"
       features={[
         { title: "Sunset Timing", description: "We track sunset angles throughout the year to position your setup at the most dramatic moment." },
         { title: "Floral Arch Design", description: "Tropical flowers, pampas grass, and dried florals styled into an arch framing the ocean." },

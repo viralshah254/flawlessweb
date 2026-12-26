@@ -13,7 +13,7 @@ export default function Page() {
       title="Bespoke Proposals"
       subtitle="Luxury Experiences"
       description="Fireworks over the ocean? A helicopter surprise? A proposal during a traditional Balinese ceremony? If you can dream it, we can make it happen."
-      heroImage="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
+      heroImage="/images/proposals/site-villa.jpg"
       features={[
         { title: "Unlimited Creativity", description: "No package constraints. We design a one-of-a-kind experience from scratch, tailored to your story." },
         { title: "Any Location in Bali", description: "Mountain tops, private islands, temples at dawn — we have access to places most planners don't." },

@@ -10,19 +10,19 @@ const weddingTypes = [
     title: "Intimate Weddings",
     guests: "2–20 guests",
     description: "An intimate celebration with your closest people, in a breathtaking Bali setting chosen just for you.",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
+    image: "/images/proposals/story-roses.jpg",
   },
   {
     title: "Destination Weddings",
     guests: "20–80 guests",
     description: "Full destination wedding coordination — venue, catering, decor, entertainment, and accommodation for your guests.",
-    image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80",
+    image: "/images/proposals/story-ubud.jpg",
   },
   {
     title: "Elopements",
     guests: "Just the two of you",
     description: "Skip the big event and elope in paradise. We handle the ceremony, styling, officiant, and a private dinner.",
-    image: "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80",
+    image: "/images/proposals/story-helicopter.jpg",
   },
 ];
 

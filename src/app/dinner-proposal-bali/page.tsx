@@ -13,7 +13,7 @@ export default function Page() {
       title="Romantic Dinner Proposals"
       subtitle="Dining Experiences"
       description="An intimate candlelit dinner under the Bali stars. Our team decorates the table, coordinates with the chef, and signals your photographer at the perfect moment."
-      heroImage="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80"
+      heroImage="/images/proposals/site-dinner.jpg"
       features={[
         { title: "Private Dining Venues", description: "Handpicked restaurants with private tables overlooking the ocean, rice fields, or jungle." },
         { title: "Chef Coordination", description: "We brief the chef so the proposal moment happens between courses, not during the main." },

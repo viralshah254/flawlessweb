@@ -12,7 +12,7 @@ export default function CTA() {
   return (
     <section id="contact" className="py-24 md:py-36 relative overflow-hidden" ref={ref}>
       <Image
-        src="/images/proposals/beach-wide.jpg"
+        src="/images/proposals/story-roses.jpg"
         alt="Flawless Proposal Bali — MARRY ME beach setup"
         fill
         className="object-cover"

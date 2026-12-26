@@ -15,7 +15,7 @@ const packages = [
     price: "From IDR 5,000,000",
     priceUSD: "~USD $315",
     location: "Seminyak, Sanur, Melasti",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+    image: "/images/proposals/site-beach.jpg",
     includes: [
       "Beach location scouting & setup",
       "Floral styling (roses & tropical flowers)",
@@ -35,7 +35,7 @@ const packages = [
     price: "From IDR 8,500,000",
     priceUSD: "~USD $535",
     location: "Uluwatu, Balangan, Gunung Payung",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+    image: "/images/proposals/site-cliff.jpg",
     includes: [
       "Private clifftop venue booking",
       "Premium floral arch & styling",
@@ -56,7 +56,7 @@ const packages = [
     price: "From IDR 7,000,000",
     priceUSD: "~USD $440",
     location: "Your Bali villa",
-    image: "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?w=800&q=80",
+    image: "/images/proposals/site-villa.jpg",
     includes: [
       "Villa decoration design & setup",
       "Full floral styling (bedroom & living area)",
@@ -77,7 +77,7 @@ const packages = [
     price: "From IDR 9,000,000",
     priceUSD: "~USD $565",
     location: "Ubud, Munduk, Sekumpul",
-    image: "https://images.unsplash.com/photo-1512757776214-26d36777b513?w=800&q=80",
+    image: "/images/proposals/story-waterfall.jpg",
     includes: [
       "Secret waterfall location access",
       "Tropical floral arrangement",
@@ -98,7 +98,7 @@ const packages = [
     price: "From IDR 6,500,000",
     priceUSD: "~USD $410",
     location: "Jimbaran, Seminyak, Ubud",
-    image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+    image: "/images/proposals/site-dinner.jpg",
     includes: [
       "Private dining venue booking",
       "Table decoration & floral centrepiece",
@@ -119,7 +119,7 @@ const packages = [
     price: "Custom Quote",
     priceUSD: "Tell us your vision",
     location: "Anywhere in Bali",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
+    image: "/images/proposals/site-custom.jpg",
     includes: [
       "Unlimited creative consultation",
       "Custom location sourcing",

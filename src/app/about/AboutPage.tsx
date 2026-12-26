@@ -37,7 +37,7 @@ export default function AboutPage() {
         <section ref={heroRef} className="relative h-[60vh] min-h-[400px] flex items-end overflow-hidden">
           <motion.div className="absolute inset-0 -inset-y-10" style={{ y: imageY }}>
             <Image
-              src="https://images.unsplash.com/photo-1604999333679-b86d54738315?w=1920&q=80"
+              src="/images/proposals/site-experience.jpg"
               alt="Bali proposal setup with flowers and candles"
               fill
               className="object-cover"
@@ -106,7 +106,7 @@ export default function AboutPage() {
                 className="relative aspect-[4/5]"
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80"
+                  src="/images/proposals/site-about-couple.jpg"
                   alt="Flawless Proposal team at work"
                   fill
                   className="object-cover"

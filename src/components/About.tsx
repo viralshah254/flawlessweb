@@ -21,7 +21,7 @@ export default function About() {
             <div className="relative">
               <div className="relative overflow-hidden aspect-[4/5]">
                 <Image
-                  src="https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=800&q=80"
+                  src="/images/proposals/site-about-kiss.jpg"
                   alt="Flawless Proposal Bali team"
                   fill
                   className="object-cover"

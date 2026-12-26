@@ -45,7 +45,7 @@ export default function Hero() {
     >
       <motion.div className="absolute inset-0 -inset-y-20" style={{ y: imageY, scale: imageScale }}>
         <Image
-          src="/images/proposals/beach-hero.jpg"
+          src="/images/proposals/site-hero.jpg"
           alt="Flawless Proposal Bali — MARRY ME setup on the beach at sunset"
           fill
           className="object-cover"
