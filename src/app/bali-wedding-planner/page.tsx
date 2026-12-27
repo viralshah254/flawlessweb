@@ -35,8 +35,6 @@ export default function Page() {
         "Ceremony officiant",
         "Transport logistics",
       ]}
-      price="From IDR 25,000,000"
-      priceNote="~USD $1,575 · Varies by guest count & venue"
     />
   );
 }

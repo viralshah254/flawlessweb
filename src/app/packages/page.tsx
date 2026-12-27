@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import PackagesPage from "./PackagesPage";
 
 export const metadata: Metadata = {
-  title: "Bali Proposal Packages & Prices | Flawless Proposal Bali",
+  title: "Bali Proposal Packages | Flawless Proposal Bali",
   description:
-    "Compare beach, cliff, villa, dinner and waterfall proposals by price, privacy and photography options. Ask for a quote for your Bali dates.",
+    "Compare beach, cliff, villa, dinner and waterfall proposal packages by location, privacy and photography options. Ask for a quote for your Bali dates.",
   alternates: {
     canonical: "https://www.flawlessbaliproposal.com/packages",
   },

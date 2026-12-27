@@ -12,8 +12,6 @@ const packages = [
   {
     name: "Intimate Beach",
     tagline: "Sunrise or sunset on the sand",
-    price: "From IDR 5,000,000",
-    priceUSD: "~USD $315",
     location: "Seminyak, Sanur, Melasti",
     image: "/images/proposals/site-beach.jpg",
     includes: [
@@ -32,8 +30,6 @@ const packages = [
   {
     name: "Clifftop Sunset",
     tagline: "Dramatic ocean panorama",
-    price: "From IDR 8,500,000",
-    priceUSD: "~USD $535",
     location: "Uluwatu, Balangan, Gunung Payung",
     image: "/images/proposals/site-cliff.jpg",
     includes: [
@@ -53,8 +49,6 @@ const packages = [
   {
     name: "Private Villa",
     tagline: "Transform your villa into paradise",
-    price: "From IDR 7,000,000",
-    priceUSD: "~USD $440",
     location: "Your Bali villa",
     image: "/images/proposals/site-villa.jpg",
     includes: [
@@ -74,8 +68,6 @@ const packages = [
   {
     name: "Waterfall Adventure",
     tagline: "Hidden jungle magic",
-    price: "From IDR 9,000,000",
-    priceUSD: "~USD $565",
     location: "Ubud, Munduk, Sekumpul",
     image: "/images/proposals/story-waterfall.jpg",
     includes: [
@@ -95,8 +87,6 @@ const packages = [
   {
     name: "Romantic Dinner",
     tagline: "Candlelit under the stars",
-    price: "From IDR 6,500,000",
-    priceUSD: "~USD $410",
     location: "Jimbaran, Seminyak, Ubud",
     image: "/images/proposals/site-dinner.jpg",
     includes: [
@@ -116,8 +106,6 @@ const packages = [
   {
     name: "Bespoke Experience",
     tagline: "If you can dream it, we build it",
-    price: "Custom Quote",
-    priceUSD: "Tell us your vision",
     location: "Anywhere in Bali",
     image: "/images/proposals/site-custom.jpg",
     includes: [
@@ -160,7 +148,7 @@ export default function PackagesPage() {
               transition={{ duration: 0.6 }}
               className="text-primary text-xs tracking-[0.3em] uppercase font-semibold"
             >
-              Packages & Prices
+              Our Packages
             </motion.span>
             <motion.h1
               initial={{ opacity: 0, y: 30 }}
@@ -220,9 +208,7 @@ export default function PackagesPage() {
                     </div>
 
                     <div className="p-5 border-b border-navy-700/5">
-                      <p className="font-playfair text-2xl text-navy-700">{pkg.price}</p>
-                      <p className="text-navy-200 text-sm">{pkg.priceUSD}</p>
-                      <p className="text-primary text-xs mt-2 font-medium">{pkg.location}</p>
+                      <p className="text-primary text-xs font-medium">{pkg.location}</p>
                     </div>
 
                     <div className="p-5">

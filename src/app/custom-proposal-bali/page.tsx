@@ -33,8 +33,6 @@ export default function Page() {
         "Special requests & effects",
         "Full setup & cleanup",
       ]}
-      price="Custom Quote"
-      priceNote="Tell us your vision and budget"
     />
   );
 }

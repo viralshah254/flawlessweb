@@ -37,8 +37,6 @@ export default function Page() {
         "Wedding day timeline & coordination",
         "Welcome dinner planning",
       ]}
-      price="From IDR 35,000,000"
-      priceNote="~USD $2,200 · Varies by guest count, venue & inclusions"
     />
   );
 }

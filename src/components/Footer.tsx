@@ -22,7 +22,7 @@ const footerLinks = {
     { label: "About Us", href: "/about" },
     { label: "Our Portfolio", href: "/portfolio" },
     { label: "Contact", href: "/contact" },
-    { label: "Packages & Prices", href: "/packages" },
+    { label: "Packages", href: "/packages" },
     { label: "FAQ", href: "/#faq" },
   ],
   locations: [

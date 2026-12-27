@@ -35,8 +35,6 @@ export default function Page() {
         "Transport to ceremony location",
         "Light refreshments & champagne",
       ]}
-      price="From IDR 15,000,000"
-      priceNote="~USD $950 · All-inclusive for two"
     />
   );
 }

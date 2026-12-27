@@ -33,8 +33,6 @@ export default function Page() {
         "Chef coordination for timing",
         "Champagne toast",
       ]}
-      price="IDR 6,500,000"
-      priceNote="~USD $410 · Dinner for two included"
     />
   );
 }

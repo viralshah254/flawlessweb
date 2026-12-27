@@ -33,8 +33,6 @@ export default function Page() {
         "Champagne & celebration setup",
         "Rain contingency plan",
       ]}
-      price="IDR 9,000,000"
-      priceNote="~USD $565 · Transport included"
     />
   );
 }

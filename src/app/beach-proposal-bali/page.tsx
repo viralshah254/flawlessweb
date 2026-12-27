@@ -34,8 +34,6 @@ export default function Page() {
         "Full setup & cleanup",
         "Weather contingency planning",
       ]}
-      price="IDR 5,000,000"
-      priceNote="~USD $315 · Custom quotes for premium add-ons"
     />
   );
 }

@@ -35,8 +35,6 @@ export default function Page() {
         "Sunset timing coordination",
         "Full setup & cleanup",
       ]}
-      price="IDR 8,500,000"
-      priceNote="~USD $535 · Our most popular package"
     />
   );
 }

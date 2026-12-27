@@ -33,8 +33,6 @@ export default function Page() {
         "Champagne & celebration setup",
         "Complete cleanup",
       ]}
-      price="IDR 7,000,000"
-      priceNote="~USD $440 · Villa fees not included"
     />
   );
 }

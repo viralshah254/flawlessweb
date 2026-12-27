@@ -17,8 +17,6 @@ interface ServicePageProps {
   features: { title: string; description: string }[];
   locations: string[];
   includes: string[];
-  price: string;
-  priceNote: string;
 }
 
 function AnimatedSection({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
@@ -45,8 +43,6 @@ export default function ServicePageTemplate({
   features,
   locations,
   includes,
-  price,
-  priceNote,
 }: ServicePageProps) {
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -162,10 +158,6 @@ export default function ServicePageTemplate({
 
               <AnimatedSection delay={0.15}>
                 <div className="bg-white p-8 border border-navy-700/5">
-                  <h3 className="text-primary text-xs tracking-[0.3em] uppercase font-semibold mb-1">Starting From</h3>
-                  <p className="font-playfair text-4xl text-navy-700 mb-2">{price}</p>
-                  <p className="text-navy-200 text-sm mb-8">{priceNote}</p>
-
                   <h4 className="text-xs font-semibold text-navy-200 uppercase tracking-[0.2em] mb-3">
                     Available Locations
                   </h4>
