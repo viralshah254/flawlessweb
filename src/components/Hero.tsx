@@ -89,13 +89,13 @@ export default function Hero() {
         </motion.div>
 
         <h1 className="font-playfair text-5xl md:text-7xl lg:text-8xl text-white leading-[1.05] mb-8">
-          <TextReveal delay={0.4}>She Deserves a</TextReveal>
+          <TextReveal delay={0.4}>A Once-in-a-Lifetime</TextReveal>
           <br />
           <span className="italic text-primary">
-            <TextReveal delay={0.6}>Flawless</TextReveal>
-          </span>
-          <br />
-          <TextReveal delay={0.8}>Proposal</TextReveal>
+            <TextReveal delay={0.6}>Proposal</TextReveal>
+          </span>{" "}
+          <TextReveal delay={0.7}>in</TextReveal>{" "}
+          <TextReveal delay={0.8}>Bali</TextReveal>
         </h1>
 
         <motion.p
@@ -104,8 +104,8 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 1.2 }}
           className="text-white/70 font-cormorant text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed italic"
         >
-          We handle every detail &mdash; from scouting the perfect sunset cliff to hiding
-          the photographer &mdash; so you can focus on the question.
+          From private cliffside sunsets to intimate beachfront dinners, we plan every
+          detail so you can focus on asking the most important question.
         </motion.p>
 
         <motion.div
@@ -121,7 +121,7 @@ export default function Hero() {
             whileTap={{ scale: 0.98 }}
           >
             <span className="relative z-10 flex items-center justify-center gap-2">
-              Explore Packages
+              Explore Proposal Packages
               <motion.svg
                 className="w-4 h-4"
                 fill="none"

@@ -41,6 +41,13 @@ export default function Page() {
         "Wedding day timeline management",
         "Guest accommodation & transport",
       ]}
+      faqs={[
+        { q: "Can I mix and match elements from different packages?", a: "Absolutely. Our packages are starting points, not rigid menus. Want the floral scope of one package with the photography coverage of another? We build a custom quote tailored to exactly what you want." },
+        { q: "Are there hidden costs?", a: "No. We provide a detailed, transparent breakdown so you know exactly where every dollar goes — venue, catering, flowers, photography, and coordination. Any optional extras are quoted separately before you commit." },
+        { q: "What is included in the coordination fee?", a: "Your dedicated wedding coordinator manages all vendor communication, timeline creation, rehearsal walk-through, and full day-of coordination. They are your single point of contact from first call to final dance." },
+        { q: "Do you offer payment plans?", a: "Yes. We typically work with a deposit to secure the date, a second payment at the halfway point, and a final balance 4 weeks before the wedding. We are flexible and happy to discuss what works for you." },
+        { q: "What happens if we need to change the date?", a: "Life happens. We accommodate date changes with as much flexibility as possible. Venue and vendor availability is the main factor — the earlier you let us know, the more options we have." },
+      ]}
     />
   );
 }

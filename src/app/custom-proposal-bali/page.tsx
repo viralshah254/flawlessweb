@@ -37,6 +37,14 @@ export default function Page() {
         "Special requests & effects",
         "Full setup & cleanup",
       ]}
+      faqs={[
+        { q: "What counts as a custom proposal?", a: "Anything beyond our standard packages. Helicopter arrivals, private island takeovers, underwater proposals with scuba gear, mountaintop sunrise setups, flash mobs, skywriting — if you can dream it, we have probably already done something similar." },
+        { q: "How far in advance should I contact you for a custom proposal?", a: "The more complex the concept, the more lead time we need. For elaborate setups involving permits, special venues, or coordinating multiple vendors, we recommend at least 4–6 weeks. That said, we have pulled off surprise custom proposals in under a week." },
+        { q: "Can you help if I do not have a specific idea yet?", a: "Absolutely. Many clients come to us saying they just want something unforgettable. We start with a conversation about your partner — their personality, your story together, what matters to them — and build a concept from there." },
+        { q: "What about permits and logistics?", a: "We handle everything. Whether it is securing permission to use a temple courtyard, booking a helicopter landing pad, or arranging boat transfers to a private island, our team manages all permits, transport, and vendor coordination." },
+        { q: "Can you coordinate with a ring delivery?", a: "Yes. If you are shipping a ring to Bali, we can receive it securely and keep it safe until the day. We have handled customs clearance guidance, hotel concierge coordination, and even same-day jeweller visits for resizing." },
+        { q: "Do you offer multi-day proposal experiences?", a: "Yes. Some clients plan an entire Bali trip building up to the proposal — a romantic dinner on day one, an adventure tour on day two, and the proposal on day three. We design the full itinerary so every moment leads naturally to the big question." },
+      ]}
     />
   );
 }

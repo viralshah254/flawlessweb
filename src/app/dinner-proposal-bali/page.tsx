@@ -37,6 +37,14 @@ export default function Page() {
         "Chef coordination for timing",
         "Champagne toast",
       ]}
+      faqs={[
+        { q: "What kind of restaurants do you work with?", a: "We partner with Bali's top private dining venues — from beachfront tables in Jimbaran to jungle terraces in Ubud and rooftop restaurants in Seminyak. Each venue is vetted for privacy, ambiance, and food quality." },
+        { q: "Can I customise the menu?", a: "Yes. We coordinate with the chef to create a bespoke menu — whether your partner loves Indonesian cuisine, fine dining, or has specific dietary needs. We can include personal touches like a favourite dish or a shared memory on the menu card." },
+        { q: "How does the proposal moment happen during dinner?", a: "We choreograph the moment with the restaurant staff. The most popular approach: the ring arrives under a custom dessert cloche, with the photographer positioned discreetly nearby. We can also arrange musicians, a special message on the plate, or a fireworks display." },
+        { q: "Will other diners see?", a: "We exclusively book private dining areas whenever possible — a secluded table, a private room, or an entire terrace. If the venue is semi-private, we position your table for maximum intimacy and ensure the photographer blends in naturally." },
+        { q: "What is the typical budget for a dinner proposal?", a: "Contact us for a custom quote. The cost depends on the venue, cuisine, number of courses, and any extras like musicians or fireworks. We work within a range of budgets and always find the best option for your vision." },
+        { q: "Can we do sunset and dinner together?", a: "Yes — a sunset setup followed immediately by dinner is our most popular combination. We arrange the transition seamlessly: proposal at golden hour, then walk straight into your candlelit dinner." },
+      ]}
     />
   );
 }

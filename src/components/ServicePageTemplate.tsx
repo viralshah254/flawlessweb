@@ -18,6 +18,7 @@ interface ServicePageProps {
   locations: string[];
   includes: string[];
   packagesHref?: string;
+  faqs?: { q: string; a: string }[];
 }
 
 function AnimatedSection({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
@@ -45,6 +46,7 @@ export default function ServicePageTemplate({
   locations,
   includes,
   packagesHref = "/packages",
+  faqs = [],
 }: ServicePageProps) {
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -184,6 +186,43 @@ export default function ServicePageTemplate({
             </div>
           </div>
         </section>
+
+        {faqs.length > 0 && (
+          <section className="py-20 md:py-28 bg-ivory">
+            <div className="max-w-3xl mx-auto section-padding">
+              <AnimatedSection>
+                <span className="text-primary text-xs tracking-[0.3em] uppercase font-semibold">FAQ</span>
+                <h2 className="font-playfair text-3xl md:text-4xl text-navy-700 mt-3 mb-10">
+                  Frequently Asked <span className="italic text-primary">Questions</span>
+                </h2>
+              </AnimatedSection>
+              <div className="space-y-6">
+                {faqs.map((faq, i) => (
+                  <AnimatedSection key={i} delay={i * 0.05}>
+                    <div className="bg-white p-6 md:p-8 border border-navy-700/5">
+                      <h3 className="font-playfair text-lg text-navy-700 mb-3">{faq.q}</h3>
+                      <p className="text-navy-200 text-sm leading-relaxed">{faq.a}</p>
+                    </div>
+                  </AnimatedSection>
+                ))}
+              </div>
+            </div>
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: faqs.map((faq) => ({
+                    "@type": "Question",
+                    name: faq.q,
+                    acceptedAnswer: { "@type": "Answer", text: faq.a },
+                  })),
+                }),
+              }}
+            />
+          </section>
+        )}
 
         <FAQ />
       </main>

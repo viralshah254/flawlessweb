@@ -37,6 +37,14 @@ export default function Page() {
         "Champagne & celebration setup",
         "Rain contingency plan",
       ]}
+      faqs={[
+        { q: "Which waterfall is best for a proposal?", a: "It depends on the experience you want. Tegenungan is the most accessible — only a short walk from the car park. Sekumpul is the most dramatic and secluded but requires a 20-minute jungle trek. We will match the waterfall to your partner's comfort level and the vibe you are after." },
+        { q: "Will other tourists be there?", a: "We schedule proposals at off-peak hours — typically early morning before tourist groups arrive, or late afternoon when most have left. At remote waterfalls like Munduk or Sekumpul, you will often have the entire site to yourselves." },
+        { q: "What do we wear for a waterfall proposal?", a: "Light, comfortable clothing works best. Closed-toe shoes or sandals with grip for the approach walk. We advise against white or very formal outfits since there can be light spray. Our photographer will advise on what photographs best in a jungle setting." },
+        { q: "How long is the walk to the waterfall?", a: "It varies by location. Tegenungan is a 5-minute paved walk. Sekumpul requires about 20 minutes through the jungle, some of it on steps. We provide a full briefing on the route and an adventure guide who carries the setup supplies ahead of you." },
+        { q: "What happens if it rains?", a: "Rain is part of Bali's tropical charm, and waterfalls actually look more spectacular after rain. Brief showers pass quickly. We have covered rest points along the trail and backup timing. If heavy rain makes the trail unsafe, we reschedule at no cost." },
+        { q: "Can we do a waterfall and dinner on the same day?", a: "Absolutely. A morning waterfall proposal followed by a romantic dinner in Ubud is one of our most popular combinations. We coordinate the entire day — transport, timing, wardrobe change, everything." },
+      ]}
     />
   );
 }

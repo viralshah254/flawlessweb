@@ -42,6 +42,13 @@ export default function Page() {
         "Wedding day timeline & coordination",
         "Welcome dinner planning",
       ]}
+      faqs={[
+        { q: "How many guests is an intimate wedding?", a: "We consider anything under 40 guests an intimate wedding. The sweet spot for Bali is 10–25 guests — large enough for the people who matter most, small enough for personal touches and exclusive venues." },
+        { q: "What venues work for small guest counts?", a: "Bali has stunning options for intimate groups: private villa gardens, boutique resort terraces, clifftop chapels in Uluwatu, jungle pavilions in Ubud, and beachfront gazebos. Smaller venues are often more atmospheric than large ballrooms." },
+        { q: "Can you help our guests plan their Bali trip?", a: "Yes. We provide a guest information pack with accommodation recommendations, transport advice, activity suggestions, and a curated Bali guide. We also coordinate airport transfers and can organise group activities like a welcome dinner or day trip." },
+        { q: "What about a multi-day celebration?", a: "Many intimate weddings extend over 2–3 days: a welcome dinner on night one, the ceremony and reception on day two, and a relaxed pool brunch on day three. We plan the entire programme." },
+        { q: "Do we need a wedding rehearsal?", a: "For an intimate wedding, we do a walk-through with you on the day before or the morning of — timing, positions, and sequence. It is relaxed and takes about 30 minutes. No formal rehearsal dinner is needed unless you want one." },
+      ]}
     />
   );
 }

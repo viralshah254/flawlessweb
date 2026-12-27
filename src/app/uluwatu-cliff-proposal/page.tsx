@@ -39,6 +39,14 @@ export default function Page() {
         "Sunset timing coordination",
         "Full setup & cleanup",
       ]}
+      faqs={[
+        { q: "How private are the cliff venues?", a: "Our clifftop venues are exclusively booked for your proposal — no other guests, no tourists. These are private terraces and gardens on the cliff edge, not public viewpoints. You will have the entire space to yourselves." },
+        { q: "How far is Uluwatu from Seminyak?", a: "Uluwatu is approximately 45–60 minutes from Seminyak by car, depending on traffic. We coordinate transport and timing so you arrive relaxed and right on schedule for sunset." },
+        { q: "What time is sunset in Uluwatu?", a: "Sunset in Bali is between 5:45 PM and 6:30 PM year-round. We track the exact angles seasonally because the cliff faces south-west — golden hour light hits the venue differently each month." },
+        { q: "Can we have dinner after the proposal?", a: "Yes. Many of our cliff venues offer private dining with ocean views. We can arrange a multi-course dinner with a Balinese chef, champagne, and candlelight — all set up during the proposal itself." },
+        { q: "Is it safe on the cliffs?", a: "Absolutely. Our venues have proper barriers, lighting, and maintained pathways. We have been coordinating proposals at these locations for over 5 years and prioritise safety in every setup." },
+        { q: "Can you include drone footage?", a: "Yes. The cliff setting is spectacular from above — the Indian Ocean, the dramatic drop, and your intimate moment. Our drone operators are licensed and experienced with these specific locations." },
+      ]}
     />
   );
 }

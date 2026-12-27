@@ -3,6 +3,7 @@
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 const projects = [
   {
@@ -13,6 +14,7 @@ const projects = [
     description: "A sunrise beach proposal with a floral arch facing the ocean, captured by our team at Sanur.",
     image: "/images/proposals/beach-arch.jpg",
     month: "July 2026",
+    slug: "chirag-sanur-beach-proposal",
   },
   {
     id: 2,
@@ -22,6 +24,7 @@ const projects = [
     description: "Golden hour on Batu Belig with MARRY ME marquee lights, red roses, candles, and the Indian Ocean as witness.",
     image: "/images/proposals/beach-wide.jpg",
     month: "July 2026",
+    slug: "daniel-batu-belig-proposal",
   },
   {
     id: 3,
@@ -31,6 +34,7 @@ const projects = [
     description: "A secluded clifftop above one of Bali's hidden beaches. Pampas grass, tropical flowers, and a secret photographer.",
     image: "/images/proposals/site-cliff.jpg",
     month: "June 2026",
+    slug: "jordan-gunung-payung-proposal",
   },
   {
     id: 4,
@@ -40,6 +44,7 @@ const projects = [
     description: "Dramatic Balangan cliffs at sunset. We coordinated the entire setup while the couple enjoyed a spa day.",
     image: "/images/proposals/gallery-05.jpg",
     month: "May 2026",
+    slug: "gopal-balangan-cliff-proposal",
   },
   {
     id: 5,
@@ -49,6 +54,7 @@ const projects = [
     description: "A pink heart-shaped floral arch on the beach with candles and rose petals — pure magic at golden hour.",
     image: "/images/proposals/gallery-07.jpg",
     month: "July 2026",
+    slug: "baris-batu-belig-proposal",
   },
   {
     id: 6,
@@ -58,6 +64,7 @@ const projects = [
     description: "A spectacular night proposal with fireworks, red rose heart arch, and candles under the stars.",
     image: "/images/proposals/gallery-06.jpg",
     month: "July 2026",
+    slug: "thomas-batu-belig-proposal",
   },
 ];
 
@@ -123,7 +130,7 @@ export default function Projects() {
                 transition={{ duration: 0.5, delay: i * 0.08 }}
                 className="group cursor-pointer"
               >
-                <div className="relative overflow-hidden card-hover bg-white">
+                <Link href={`/portfolio/${project.slug}`} className="block relative overflow-hidden card-hover bg-white">
                   <div className="relative aspect-[4/5] overflow-hidden">
                     <Image
                       src={project.image}
@@ -159,7 +166,7 @@ export default function Projects() {
                       {project.description}
                     </p>
                   </div>
-                </div>
+                </Link>
               </motion.div>
             ))}
           </AnimatePresence>

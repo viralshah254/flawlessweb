@@ -40,6 +40,13 @@ export default function Page() {
         "Transport to ceremony location",
         "Light refreshments & champagne",
       ]}
+      faqs={[
+        { q: "What is the difference between an elopement and a small wedding?", a: "An elopement is just the two of you — no guests, no speeches, no seating charts. It is an intimate ceremony focused entirely on your commitment to each other, in a stunning Bali setting with professional photography to capture it all." },
+        { q: "Is a Bali elopement legally binding?", a: "It can be. We arrange a legal ceremony officiant and handle the Indonesian paperwork. Many couples choose a symbolic ceremony in Bali and legalise at home — we support both options and walk you through the differences." },
+        { q: "Can we elope in Bali with just a few days' notice?", a: "For a symbolic ceremony, yes — we have arranged elopements with as little as 72 hours' notice. A legal ceremony requires more lead time for document preparation, usually 2–3 weeks." },
+        { q: "What do we wear?", a: "Anything you like — formal, relaxed, or somewhere in between. Many couples choose something lighter than a traditional wedding outfit since Bali is tropical. Our hair and makeup artist works with any style. We can recommend Bali-based tailors and boutiques if needed." },
+        { q: "Can we add guests later or combine it with a celebration?", a: "Of course. Some couples elope privately and then host a dinner or party for friends and family the next day. We can plan both — the intimate ceremony and the celebration — as one seamless experience." },
+      ]}
     />
   );
 }

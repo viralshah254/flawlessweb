@@ -38,6 +38,14 @@ export default function Page() {
         "Full setup & cleanup",
         "Weather contingency planning",
       ]}
+      faqs={[
+        { q: "What is the best time of day for a beach proposal in Bali?", a: "Sunset is the most popular — typically between 5:30 and 6:30 PM depending on the season. We track sunset angles year-round to position your setup at the most dramatic moment. Sunrise proposals at 6 AM are also beautiful and much more private." },
+        { q: "What happens if it rains on the day?", a: "Bali has a tropical climate, and brief showers are common. We monitor weather closely and have covered backup locations ready. If conditions are truly unsuitable, we reschedule at no extra cost — usually just a day or two." },
+        { q: "Can other people see us on the beach?", a: "We choose timing and positioning carefully to minimise passersby. Some beaches like Melasti offer near-total privacy. For popular beaches like Seminyak, we use early morning or strategic positioning away from the main walkways." },
+        { q: "How far in advance should I book?", a: "We recommend at least 2–3 weeks, though we have arranged proposals with as little as 48 hours notice. Peak season (June–September and December) books up faster, so earlier is better." },
+        { q: "Is the photographer really hidden?", a: "Yes. Our photographers arrive before you and position themselves at a natural vantage point — behind a rock, at a nearby café, or dressed as a tourist. Your partner genuinely will not know they are there until after the proposal." },
+        { q: "How long does the setup take?", a: "Our team arrives 1.5–2 hours before your scheduled time to build the full installation. You will not see any of the preparation. We coordinate a cover story with you so your partner suspects nothing." },
+      ]}
     />
   );
 }
