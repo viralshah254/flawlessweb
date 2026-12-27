@@ -2,9 +2,13 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Bali Waterfall Marriage Proposal | Flawless Proposal Bali",
+  title: "Bali Waterfall Marriage Proposal",
   description: "Propose surrounded by lush jungle and cascading water. The most magical, hidden-gem waterfall locations in Bali.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/waterfall-proposal-bali" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/waterfall-proposal-bali",
+    images: [{ url: "/images/og-site-jungle.jpg", width: 1200, height: 630, alt: "Waterfall proposal in Bali jungle" }],
+  },
 };
 
 export default function Page() {

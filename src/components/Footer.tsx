@@ -55,7 +55,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/flawlessproposalbali"
+                href="https://www.instagram.com/flawless_proposalbali"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 bg-white/5 flex items-center justify-center hover:bg-primary hover:text-navy-700 transition-colors"

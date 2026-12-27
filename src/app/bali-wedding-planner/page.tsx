@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Planning your wedding in Bali from abroad? Meet the local team, explore real weddings and ask what we can coordinate for your date and guest count.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/bali-wedding-planner" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/bali-wedding-planner",
+    images: [{ url: "/images/og-story-roses.jpg", width: 1200, height: 630, alt: "Bali destination wedding planning by Flawless Proposal" }],
+  },
 };
 
 export default function Page() {
@@ -13,6 +17,7 @@ export default function Page() {
     <ServicePageTemplate
       title="Destination Weddings in Bali"
       subtitle="Wedding Planning"
+      packagesHref="/bali-wedding-packages"
       description="From elopements for two to celebrations for eighty guests, we coordinate every detail of your Bali wedding. Meet the local team who makes it happen."
       heroImage="/images/proposals/story-roses.jpg"
       features={[

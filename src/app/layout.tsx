@@ -90,17 +90,20 @@ function OrganizationSchema() {
     description:
       "Bali-based marriage proposal and wedding planning company specializing in surprise engagements, romantic dinners, beach proposals, private villa proposals, waterfall proposals and destination celebrations.",
     url: "https://www.flawlessbaliproposal.com",
-    telephone: "+62",
+    telephone: "+6285829335272",
+    email: "flawlessaffairs6@gmail.com",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Denpasar",
+      streetAddress: "Kerobokan Kaja",
+      addressLocality: "Kuta Utara",
       addressRegion: "Bali",
+      postalCode: "80361",
       addressCountry: "ID",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: -8.6500,
-      longitude: 115.2167,
+      latitude: -8.6478,
+      longitude: 115.1685,
     },
     areaServed: {
       "@type": "Place",
@@ -117,6 +120,7 @@ function OrganizationSchema() {
     image: "https://www.flawlessbaliproposal.com/images/og-image.jpg",
     sameAs: [
       "https://www.instagram.com/flawless_proposalbali",
+      "https://www.tiktok.com/@flawlessproposalbali",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",

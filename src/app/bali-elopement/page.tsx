@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Elope in Bali with a private ceremony at a stunning location. Photography, flowers, officiant, and styling included. Stress-free planning from abroad.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/bali-elopement" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/bali-elopement",
+    images: [{ url: "/images/og-site-cliff.jpg", width: 1200, height: 630, alt: "Bali elopement ceremony on a clifftop" }],
+  },
 };
 
 export default function Page() {
@@ -13,6 +17,7 @@ export default function Page() {
     <ServicePageTemplate
       title="Elopements in Bali"
       subtitle="Just the Two of You"
+      packagesHref="/bali-wedding-packages"
       description="Skip the stress of a large wedding and elope in one of the most beautiful places on earth. We handle every detail — you just show up and say yes."
       heroImage="/images/proposals/site-cliff.jpg"
       features={[

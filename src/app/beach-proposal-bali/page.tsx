@@ -2,10 +2,14 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Bali Beach Proposals & Sunset Setups | Flawless Proposal Bali",
+  title: "Bali Beach Proposals & Sunset Setups",
   description:
     "Compare sunrise and sunset beach proposals in Bali. See how beach access, passersby and the photographer's position can change your plans.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/beach-proposal-bali" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/beach-proposal-bali",
+    images: [{ url: "/images/og-site-beach.jpg", width: 1200, height: 630, alt: "Beach proposal setup in Bali with floral arch and candles at sunset" }],
+  },
 };
 
 export default function Page() {

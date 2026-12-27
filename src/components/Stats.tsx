@@ -4,12 +4,15 @@ import { useEffect, useState, useRef } from "react";
 import { motion, useInView, useScroll, useTransform } from "framer-motion";
 
 function Counter({ end, suffix = "", decimals = 0, duration = 2000 }: { end: number; suffix?: string; decimals?: number; duration?: number }) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(end);
+  const [hasAnimated, setHasAnimated] = useState(false);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
 
   useEffect(() => {
-    if (!isInView) return;
+    if (!isInView || hasAnimated) return;
+    setCount(0);
+    setHasAnimated(true);
     const target = end;
     const steps = duration / 16;
     let current = 0;
@@ -27,7 +30,7 @@ function Counter({ end, suffix = "", decimals = 0, duration = 2000 }: { end: num
       }
     }, 16);
     return () => clearInterval(timer);
-  }, [isInView, end, decimals, duration]);
+  }, [isInView, end, decimals, duration, hasAnimated]);
 
   return <span ref={ref}>{decimals > 0 ? count.toFixed(decimals) : count}{suffix}</span>;
 }

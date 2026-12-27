@@ -2,9 +2,13 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Romantic Dinner Proposal in Bali | Flawless Proposal Bali",
+  title: "Romantic Dinner Proposal in Bali",
   description: "An intimate candlelit dinner under the stars. We coordinate the table, chef, and hidden photographer for the perfect moment.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/dinner-proposal-bali" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/dinner-proposal-bali",
+    images: [{ url: "/images/og-site-dinner.jpg", width: 1200, height: 630, alt: "Romantic dinner proposal in Bali with neon sign" }],
+  },
 };
 
 export default function Page() {

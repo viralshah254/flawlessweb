@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Plan an intimate wedding in Bali for 10–40 guests. Full coordination, stunning venues, and every detail handled by our local team.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/intimate-wedding-bali" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/intimate-wedding-bali",
+    images: [{ url: "/images/og-site-dinner.jpg", width: 1200, height: 630, alt: "Intimate wedding celebration in Bali" }],
+  },
 };
 
 export default function Page() {
@@ -13,6 +17,7 @@ export default function Page() {
     <ServicePageTemplate
       title="Intimate Weddings in Bali"
       subtitle="Small Guest Count, Big Moments"
+      packagesHref="/bali-wedding-packages"
       description="Not an elopement and not a 200-person affair. Our intimate weddings are for couples who want their closest people in one of the most beautiful settings in the world."
       heroImage="/images/proposals/site-dinner.jpg"
       features={[

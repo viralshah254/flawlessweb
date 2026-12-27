@@ -2,10 +2,14 @@ import type { Metadata } from "next";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 
 export const metadata: Metadata = {
-  title: "Bali Wedding Packages & Pricing | Flawless Proposal Bali",
+  title: "Bali Wedding Packages",
   description:
     "All-inclusive Bali wedding packages from intimate elopements to grand celebrations. Transparent pricing, flexible options, and full coordination included.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/bali-wedding-packages" },
+  openGraph: {
+    url: "https://www.flawlessbaliproposal.com/bali-wedding-packages",
+    images: [{ url: "/images/og-story-roses.jpg", width: 1200, height: 630, alt: "Bali wedding packages by Flawless Proposal" }],
+  },
 };
 
 export default function Page() {
@@ -13,6 +17,7 @@ export default function Page() {
     <ServicePageTemplate
       title="Wedding Packages & Pricing"
       subtitle="Bali Weddings"
+      packagesHref="/bali-wedding-packages"
       description="Transparent, all-inclusive wedding packages designed for couples planning from abroad. Every package includes a dedicated coordinator, venue sourcing, and full event design."
       heroImage="/images/proposals/story-roses.jpg"
       features={[

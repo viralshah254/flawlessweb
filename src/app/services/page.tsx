@@ -3,7 +3,7 @@ import Services from "@/components/Services";
 import Process from "@/components/Process";
 
 export const metadata: Metadata = {
-  title: "Proposal & Wedding Services in Bali | Flawless Proposal Bali",
+  title: "Proposal & Wedding Services in Bali",
   description:
     "Beach proposals, cliff proposals, villa setups, waterfall surprises, dinner proposals, and fully custom experiences. Explore all our Bali proposal and wedding services.",
   alternates: { canonical: "https://www.flawlessbaliproposal.com/services" },

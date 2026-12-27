@@ -17,6 +17,7 @@ interface ServicePageProps {
   features: { title: string; description: string }[];
   locations: string[];
   includes: string[];
+  packagesHref?: string;
 }
 
 function AnimatedSection({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
@@ -43,6 +44,7 @@ export default function ServicePageTemplate({
   features,
   locations,
   includes,
+  packagesHref = "/packages",
 }: ServicePageProps) {
   const heroRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -107,7 +109,7 @@ export default function ServicePageTemplate({
                 Get a Quote
               </a>
               <a
-                href="/packages"
+                href={packagesHref}
                 className="border border-white/30 text-white px-8 py-4 text-sm uppercase tracking-[0.15em] font-semibold text-center hover:border-primary hover:text-primary transition-colors"
               >
                 Compare All Packages
